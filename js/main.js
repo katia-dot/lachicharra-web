@@ -8,7 +8,7 @@
 
   /* ---------- site map ---------- */
   const MAP = [
-    {id:'nosotros', name:'Nosotros', desc:'Una empresa de más de 27 años en el norte de México.', subs:[['quienes-somos','Quiénes somos'],['historia','Historia'],['mision-vision-valores','Misión, visión y valores']]},
+    {id:'nosotros', name:'Nosotros', desc:'Una empresa de más de 27 años en el norte de México.', subs:[['quienes-somos','Quiénes somos'],['historia','Historia']]},
     {id:'servicios-cap', name:'Servicios', desc:'Transporte de carga sencillo y full, y venta de equipo.', subs:[['servicios','Servicios'],['industrias','Industrias'],['cobertura','Cobertura'],['escala-operativa','Escala operativa']]},
     {id:'por-que-nosotros', name:'¿Por qué nosotros?', desc:'Control operativo en tiempo real y estándares auditables.', subs:[['lo-que-nos-diferencia','Lo que nos diferencia'],['rastreo-gps','Rastreo GPS 24/7'],['certificaciones','Certificaciones'],['testimonios','Clientes'],['empresas','Empresas que operan con nosotros']]},
     {id:'cultura-cap', name:'Cultura', desc:'Las personas que sostienen la operación.', subs:[['cultura','Cultura'],['nuestra-gente','Nuestra gente']]},
