@@ -483,6 +483,7 @@ footer .crumb svg{width:22px;height:14px;fill:var(--ink)}
 .hp i::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg)}
 .hp.red{background:var(--red)}
 .hp.red::after{display:none}
+#hpgrid .hp:nth-child(2) img{filter:grayscale(1)}
 .nextpg{display:block;text-decoration:none;color:#f5f5f7;background:var(--dk);padding:110px 0;text-align:center;position:relative;overflow:hidden}
 .nextpg small{display:block;color:#86868b;font-size:17px;font-weight:600}
 .nextpg b{display:block;font-size:clamp(48px,8vw,104px);letter-spacing:-.04em;line-height:1;margin-top:10px;transition:color .3s}
